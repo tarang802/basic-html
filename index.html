@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | HTML Layout</title>
+</head>
+<body>
+
+  <!-- Header / Hero Section -->
+  <header>
+    <h1>Hi, I'm Tarang Gupta</h1>
+    <p>Dev at Microsoft Innovations Club</p>
+    <p>Full Stack Web Developer & Tech Enthusiast</p>
+    <img src="profile.jpg" alt="Profile photo of Tarang" width="250" height="300">
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a first-year Computer Science student passionate about building clean, user-friendly websites.
+      I enjoy learning new technologies and collaborating on projects that solve real-world problems.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <article>
+      <h3>Game Store Website</h3>
+      <img src="gaming.png" alt="Game Store Project Screenshot" width="400">
+      <p>A static e-commerce website made using HTML, CSS, and JavaScript.</p>
+      <a href="https://hackathrone-marketing-site.vercel.app/">View Project</a>
+    </article>
+
+    <article>
+      <h3>Drumkit Player</h3>
+      <img src="drumkit.png" alt="Online Drumkit player screenshot" width="400">
+      <p>A dynamic Built on JavaScript using DOM Manipulation.</p>
+      <a href="https://tarang802.github.io/html-nolagdrumkit/">View Project</a>
+    </article>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript (Basics)</li>
+      <li>Git & GitHub</li>
+      <li>Team Collaboration</li>
+    </ul>
+    <table border="1">
+      <caption>Skill Proficiency</caption>
+      <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Experience Level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>HTML</td><td>Intermediate</td></tr>
+        <tr><td>CSS</td><td>Beginner</td></tr>
+        <tr><td>JavaScript</td><td>Beginner</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Your Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Your Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+      <input type="submit" value="Send">
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Tarang Gupta | Built with ❤️ For Microsoft Innovations Club</p>
+  </footer>
+
+</body>
+</html>
